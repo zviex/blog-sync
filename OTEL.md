@@ -14,7 +14,7 @@ Baggage
 
 
 ## OTLP
-```proto
+```protobuf
 message LogsData {
   repeated ResourceLogs resource_logs = 1;
 }
